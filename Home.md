@@ -12,4 +12,4 @@ Details for Storyboard roadmap items can be found in the issues that are tagged 
 |-----------|----------------------------------|-----------------------------------------|
 | 1.1.0     | Slide Show                       | [[Storyboard-1.1.0|Storyboard-1.1.0]]   |
 | 1.2.0     | Horizontal Scroll                | [[Storyboard-1.2.0|Storyboard-1.2.0]]   |
-| 1.3.0     | Author select defaults and likes | [[Storyboard-1.3.0|Storyboard-1.3.0]]   |
+| 1.3.0     | Author conf., likes and copyright| [[Storyboard-1.3.0|Storyboard-1.3.0]]   |
