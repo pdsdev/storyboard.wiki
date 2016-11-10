@@ -10,6 +10,6 @@ Details for Storyboard roadmap items can be found in the issues that are tagged 
 
 | Milestone |      Feature                       | Details                                 |
 |-----------|------------------------------------|-----------------------------------------|
-| 1.0.0     | Edit, Packets, save and Slide Show | [[Storyboard-1.0.0|Storyboard-1.0.0]]   |
+| 1.0.0     | Edit, Packets, Save and Slide Show | [[Storyboard-1.0.0|Storyboard-1.0.0]]   |
 | 1.1.0     | Horizontal and book themes         | [[Storyboard-1.1.0|Storyboard-1.1.0]]   |
 | 1.2.0     | Author conf., likes and copyright  | [[Storyboard-1.2.0|Storyboard-1.2.0]]   |
