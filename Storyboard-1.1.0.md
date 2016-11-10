@@ -1,7 +1,10 @@
 # Features
 
-### Slide show
-- Each story card is shown one at a time full browser. 
-- A user can move forward and backwards through the slides. 
-- A user can return to the timeline at any point.
+### Horizontal Scroll
 
+- Have each story card display full browser height and one next to the other in a horizontal arrangement.
+- Scroll to the right to view the next card.
+
+### Book layout
+
+- Present in a comic book style layout.
